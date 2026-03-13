@@ -1,0 +1,7 @@
+.claude
+__pycache__/
+*.pyc
+data/
+models/stellonnet_*.pt
+.venv/
+*.DS_Store
